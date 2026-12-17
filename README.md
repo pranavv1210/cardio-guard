@@ -27,6 +27,8 @@ Current validation:
 | Public PhysioNet/CinC 2016 training archive, all public records | 98.36% (3187/3240) |
 | Bundled smoke-test samples (`samples/normal_heart_sound.wav`, `samples/abnormal_heart_sound.wav`) | 100% (2/2) |
 
+The 98.36% score on all 3,240 public recordings is an in-sample evaluation of the fitted model and is not an independent estimate of generalization. Use the 80/20 stratified holdout result (92.13%) as the more meaningful validation metric. The bundled two-sample smoke test checks wiring only; it is not a performance benchmark.
+
 Holdout metrics:
 
 | Metric | Value |
